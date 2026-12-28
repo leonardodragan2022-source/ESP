@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "mobesp",
+  "version": "${version}",
+  "name": "ESP",
+  "description": "Toggleable see-through outlines for living entities.",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.example.mobesp.MobEspClient"]
+  },
+  "mixins": ["mobesp.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
